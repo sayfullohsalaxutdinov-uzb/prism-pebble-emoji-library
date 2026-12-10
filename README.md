@@ -1,5 +1,7 @@
 # Emoji Asset Library — Unicode 18.0 Baseline
 
+![Visual preview of the Unicode emoji catalogue](preview.svg)
+
 A structured, extensible inventory for an original emoji asset library. The folder layout follows the presentation pattern of [icons8/3d-kit](https://github.com/icons8/3d-kit) (`png/`, root documentation, package metadata, ignore rules, and a visual preview); no Icons8 artwork is included or copied.
 
 ## What is included
@@ -62,4 +64,5 @@ python scripts/build_inventory.py
 ## Data and artwork licensing
 
 The Unicode source file is © Unicode, Inc. and provided under the [Unicode License v3](https://www.unicode.org/license.txt). The inventory records standard character names and code points; it does not contain Unicode vendor artwork. No license has yet been assigned to the original artwork planned for this project. Confirm ownership and select an artwork license before public release. The project is independent of and unaffiliated with Icons8.
+
 
