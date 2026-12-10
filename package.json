@@ -2,8 +2,18 @@
   "name": "prism-pebble-emoji-library",
   "version": "0.1.0",
   "private": true,
-  "description": "A curated everyday emoji starter set with a complete Unicode reference inventory",
+  "description": "Curated everyday emoji starter set, full Unicode reference catalog, and Black & Gold artwork production briefs",
   "license": "UNLICENSED",
-  "files": ["png", "core-set.json", "core-set.csv", "manifest.json", "emoji-inventory.csv", "README.md", "preview.svg", "data/emoji-test-18.0.txt"]
+  "files": [
+    "png",
+    "core-set.json",
+    "core-set.csv",
+    "manifest.json",
+    "emoji-inventory.csv",
+    "README.md",
+    "preview.svg",
+    "data/emoji-test-18.0.txt",
+    "ART-DIRECTION.md"
+  ]
 }
 
