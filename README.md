@@ -1,68 +1,66 @@
-# Emoji Asset Library — Unicode 18.0 Baseline
+# Emoji Asset Library — Core Everyday Set
 
-![Visual preview of the Unicode emoji catalogue](preview.svg)
+![Visual preview of the core emoji assortment](preview.svg)
 
-A structured, extensible inventory for an original emoji asset library. The folder layout follows the presentation pattern of [icons8/3d-kit](https://github.com/icons8/3d-kit) (`png/`, root documentation, package metadata, ignore rules, and a visual preview); no Icons8 artwork is included or copied.
+A small, visual starter assortment of **67 familiar emoji concepts** across 9 categories. The preview shows the actual emoji characters included in the core set, so visitors can quickly picture the range before using the library.
 
-## What is included
+> The preview renders Unicode glyphs with the viewer’s system emoji font. Original transparent PNG artwork in the Prism Pebble visual style is planned separately and is not included yet.
 
-- **3,963 fully-qualified emoji sequences** from the official Unicode Emoji 18.0 test data, with glyph, CLDR short name, group, subgroup, code points, stable ID, and proposed filename.
-- JSON source of truth in `manifest.json` and an Excel-friendly `emoji-inventory.csv`.
-- The original Unicode source data in `data/emoji-test-18.0.txt` and a script to regenerate the inventory.
-- A proposed original visual language and a preview concept.
+## Browse the starter assortment
 
-The linked Figma pack is described publicly as containing 1,700+ raster emojis in eight categories. Its published pages do not provide a named item manifest, and its MCP visual export was unavailable during preparation. This Unicode inventory is a complete, quality-controlled baseline from another authoritative source; it is **not claimed to be an exact item-for-item transcription of the Figma pack**. It also includes the Unicode `Activities` group as its own category. If the pack-specific scope is needed later, compare the Figma export against this inventory.
+- `core-set.csv` — compact, spreadsheet-friendly list of the 67 selected items.
+- `core-set.json` — structured core set with stable IDs, categories, code points, and planned filenames.
+- `preview.svg` — the visual assortment shown above.
 
-## Proposed visual system: Prism Pebble
+The core set is an editorial selection of everyday concepts, not a claim about measured usage frequency. It covers Smileys, People, Animals & Nature, Food & Drink, Travel & Places, Activities, Objects, Symbols, and Flags.
 
-- Original, friendly 3D forms with softly rounded silhouettes and restrained highlights.
-- Consistent upper-left key light, gentle lower-right contact shadow, shared camera angle.
-- Saturated but balanced colors, with details legible at 32 px.
-- Canvas: 1200 × 1200 px, centered subject, transparent background, PNG RGBA.
-- Review every asset at 32, 64, and 128 px.
-- These rules define new artwork; they do not reproduce Unicode vendor artwork or the linked Figma pack.
+## Full reference catalogue
+
+For users who need broader Unicode coverage, `emoji-inventory.csv` and `manifest.json` contain the complete 3,963-entry Unicode 18.0 fully-qualified reference inventory. The core set is the approachable starting point; the full reference catalogue is optional.
+
+The core set uses the official Unicode names and code points, but it is not an item-for-item transcription of the linked Figma pack. Its public pages do not provide a named item manifest. The repo layout follows the presentation pattern of [icons8/3d-kit](https://github.com/icons8/3d-kit); no Icons8 artwork is included or copied.
+
+## Visual direction for the original assets
+
+- Friendly 3D forms with softly rounded silhouettes and restrained highlights.
+- Consistent upper-left key light and gentle lower-right contact shadow.
+- Balanced, clear colors that remain legible at 32 px.
+- 1200 × 1200 px, centered subject, transparent background, PNG RGBA.
 
 ## Layout
 
 ```text
-png/                       Original transparent PNG assets (not generated yet)
-data/emoji-test-18.0.txt   Pinned official Unicode source data
-scripts/build_inventory.py Regenerates manifest.json and emoji-inventory.csv
-manifest.json              Full structured inventory and asset lifecycle state
-emoji-inventory.csv        Spreadsheet-friendly inventory
-preview.svg                Palette and style concept, not an asset contact sheet
-README.md                  Usage, design rules, provenance, and licensing notes
-package.json
-.gitignore
+png/                       Original transparent PNG artwork (planned)
+core-set.csv               Curated everyday starter assortment
+core-set.json              Structured core assortment and asset lifecycle
+preview.svg                Visual preview of the curated assortment
+data/emoji-test-18.0.txt   Pinned Unicode source for full reference catalogue
+manifest.json              Full Unicode reference manifest
+emoji-inventory.csv        Full Unicode reference CSV
+scripts/build_core_set.py  Regenerates core-set.json and core-set.csv
+scripts/build_inventory.py Regenerates the full reference catalogue
+scripts/build_preview.py   Regenerates preview.svg from core-set.json
 ```
 
-## Find and use an entry
-
-Search `emoji-inventory.csv` by name/category or inspect `manifest.json`. IDs are derived from Unicode code points and remain stable across visual redesigns. Filenames use a readable name plus code points to prevent collisions.
+## Use an item
 
 ```html
 <img src="png/grinning-face--1f600.png" alt="Grinning face" width="64" height="64">
 ```
 
-Inventory entries currently have `status: "planned"` and `assetAvailable: false`; they describe Unicode characters, not completed artwork. Create original designs before adding their files to `png/`, then set the corresponding item to `ready` and `assetAvailable: true`.
+Core-set entries have `status: "planned"` and `assetAvailable: false` until their original PNG artwork is created and reviewed. Stable IDs and filenames keep redesigns compatible.
 
-## Regenerate inventory
+## Rebuild the catalogues and preview
 
-Requires Python 3, no third-party packages:
+Requires Python 3. No third-party packages are needed.
 
 ```bash
+python scripts/build_core_set.py
 python scripts/build_inventory.py
+python scripts/build_preview.py
 ```
 
-## Versioning and redesign
+## Licensing
 
-- Patch: documentation or non-visual metadata correction.
-- Minor: add new entries or completed artwork without changing existing IDs.
-- Major: break IDs, filenames, or package paths.
-- Redesign: retain each ID and filename, replace its PNG, increment `revision`, and describe the change in release notes.
-
-## Data and artwork licensing
-
-The Unicode source file is © Unicode, Inc. and provided under the [Unicode License v3](https://www.unicode.org/license.txt). The inventory records standard character names and code points; it does not contain Unicode vendor artwork. No license has yet been assigned to the original artwork planned for this project. Confirm ownership and select an artwork license before public release. The project is independent of and unaffiliated with Icons8.
-
+The pinned Unicode source is © Unicode, Inc. and distributed under the [Unicode License v3](https://www.unicode.org/license.txt). The inventory contains standard names and code points, not Unicode vendor artwork. No license has yet been assigned to the original artwork planned for this project; confirm its ownership and choose an artwork license before public release. This project is independent of and unaffiliated with Icons8.
 
