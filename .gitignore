@@ -1,0 +1,13 @@
+# OS/editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.tmp
+.vscode/
+.idea/
+
+# Dependencies and generated output
+node_modules/
+dist/
+coverage/

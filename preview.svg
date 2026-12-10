@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="720" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Prism Pebble Emoji Library — preview concept</title>
+  <desc id="desc">A placeholder overview showing proposed colors and visual language. It does not depict the source emojis.</desc>
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f4f8ff"/><stop offset="1" stop-color="#e8e5ff"/></linearGradient><linearGradient id="orb" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#91d7ff"/><stop offset="1" stop-color="#6878f5"/></linearGradient><filter id="shadow" x="-.5" y="-.5" width="2" height="2"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#283b72" flood-opacity=".2"/></filter></defs>
+  <rect width="1200" height="720" rx="36" fill="url(#bg)"/>
+  <text x="72" y="100" font-family="Arial,sans-serif" font-size="20" font-weight="700" letter-spacing="4" fill="#657097">ORIGINAL EMOJI SYSTEM · CONCEPT</text>
+  <text x="72" y="168" font-family="Arial,sans-serif" font-size="48" font-weight="700" fill="#17234a">Prism Pebble</text>
+  <text x="72" y="208" font-family="Arial,sans-serif" font-size="20" fill="#576485">Soft 3D forms · transparent PNG · 1200 × 1200 px</text>
+  <g filter="url(#shadow)"><circle cx="230" cy="390" r="100" fill="url(#orb)"/><circle cx="210" cy="355" r="22" fill="#fff" opacity=".55"/><circle cx="480" cy="390" r="100" fill="#ffb56e"/><ellipse cx="455" cy="352" rx="30" ry="14" fill="#fff" opacity=".35"/><circle cx="730" cy="390" r="100" fill="#a6e5b0"/><ellipse cx="705" cy="352" rx="30" ry="14" fill="#fff" opacity=".4"/><circle cx="980" cy="390" r="100" fill="#ed9bcb"/><ellipse cx="955" cy="352" rx="30" ry="14" fill="#fff" opacity=".4"/></g>
+  <g font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#536080" text-anchor="middle"><text x="230" y="535">COOL BLUE</text><text x="480" y="535">WARM AMBER</text><text x="730" y="535">FRESH MINT</text><text x="980" y="535">SOFT ROSE</text></g>
+  <rect x="72" y="594" width="1056" height="1" fill="#ccd4e8"/><text x="72" y="642" font-family="Arial,sans-serif" font-size="16" fill="#75809c">Placeholder palette study — not an emoji inventory or final asset preview.</text>
+</svg>

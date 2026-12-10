@@ -1,0 +1,8 @@
+{
+  "name": "independent-emoji-asset-library",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Original emoji asset library with a Unicode 18.0 inventory baseline",
+  "license": "UNLICENSED",
+  "files": ["png", "manifest.json", "emoji-inventory.csv", "README.md", "preview.svg", "data/emoji-test-18.0.txt"]
+}
