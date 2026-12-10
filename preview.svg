@@ -1,31 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="920" viewBox="0 0 1200 920" role="img" aria-labelledby="title desc">
-  <title id="title">Prism Pebble Emoji Library preview</title>
-  <desc id="desc">A visual sample of 12 Unicode 18.0 emoji sequences across major categories. Glyphs are system-rendered; original PNG artwork is still in progress.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5f8ff"/><stop offset="1" stop-color="#e8e9ff"/></linearGradient>
-    <filter id="shadow" x="-20%" y="-20%" width="140%" height="150%"><feDropShadow dx="0" dy="10" stdDeviation="12" flood-color="#263568" flood-opacity=".09"/></filter>
-  </defs>
-  <rect width="1200" height="920" rx="32" fill="url(#bg)"/>
-  <text x="64" y="72" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="3" fill="#657196">PRISM PEBBLE · EMOJI LIBRARY</text>
-  <text x="64" y="132" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#17234a">A full emoji catalogue, ready to explore</text>
-  <text x="64" y="170" font-family="Arial,sans-serif" font-size="18" fill="#586585">Unicode 18.0 · 3,963 sequences · names, groups, variants and stable IDs</text>
-  <rect x="64" y="196" width="1072" height="42" rx="21" fill="#fff" opacity=".78"/>
-  <circle cx="86" cy="217" r="6" fill="#f1a85a"/>
-  <text x="104" y="223" font-family="Arial,sans-serif" font-size="15" fill="#526080">Catalog preview uses platform emoji glyphs. Original transparent PNG artwork is in progress.</text>
-  <g filter="url(#shadow)" font-family="Arial,sans-serif">
-    <g transform="translate(64 270)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">SMILEYS</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="58">🥹</text><text x="102" y="91" font-size="16" font-weight="700" fill="#202b4d">Face holding</text><text x="102" y="114" font-size="16" font-weight="700" fill="#202b4d">back tears</text></g>
-    <g transform="translate(338 270)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">PEOPLE</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="54">🧑🏽‍🎨</text><text x="108" y="91" font-size="16" font-weight="700" fill="#202b4d">Artist</text><text x="108" y="114" font-size="14" fill="#65708d">medium skin tone</text></g>
-    <g transform="translate(612 270)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">ANIMALS &amp; NATURE</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="58">🦋</text><text x="102" y="101" font-size="16" font-weight="700" fill="#202b4d">Butterfly</text></g>
-    <g transform="translate(886 270)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">FOOD &amp; DRINK</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="58">🍜</text><text x="102" y="101" font-size="16" font-weight="700" fill="#202b4d">Steaming bowl</text></g>
-    <g transform="translate(64 458)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">TRAVEL &amp; PLACES</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="58">🚀</text><text x="102" y="101" font-size="16" font-weight="700" fill="#202b4d">Rocket</text></g>
-    <g transform="translate(338 458)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">ACTIVITIES</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="58">🏸</text><text x="102" y="101" font-size="16" font-weight="700" fill="#202b4d">Badminton</text></g>
-    <g transform="translate(612 458)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">OBJECTS</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="58">🔭</text><text x="102" y="101" font-size="16" font-weight="700" fill="#202b4d">Telescope</text></g>
-    <g transform="translate(886 458)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">SYMBOLS</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="58">🫶</text><text x="102" y="101" font-size="16" font-weight="700" fill="#202b4d">Heart hands</text></g>
-    <g transform="translate(64 646)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">FLAGS</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="58">🇺🇿</text><text x="102" y="101" font-size="16" font-weight="700" fill="#202b4d">Uzbekistan</text></g>
-    <g transform="translate(338 646)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">FAMILY SEQUENCE</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="44">👨‍👩‍👧‍👦</text><text x="24" y="143" font-size="14" font-weight="700" fill="#202b4d">Family: man, woman, girl, boy</text></g>
-    <g transform="translate(612 646)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">SKIN TONE VARIANT</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="48">👋🏿</text><text x="24" y="143" font-size="14" font-weight="700" fill="#202b4d">Waving hand: dark skin tone</text></g>
-    <g transform="translate(886 646)"><rect width="250" height="166" rx="22" fill="#fff"/><text x="24" y="32" font-size="12" font-weight="700" letter-spacing="1.4" fill="#697696">ZWJ SEQUENCE</text><text x="24" y="108" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="48">🧑‍🚀</text><text x="24" y="143" font-size="14" font-weight="700" fill="#202b4d">Astronaut</text></g>
-  </g>
-  <text x="64" y="872" font-family="Arial,sans-serif" font-size="14" fill="#77829d">Inventory entries include their Unicode code points, CLDR names, categories and reproducible asset filenames.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1080" viewBox="0 0 1200 1080" role="img" aria-labelledby="title desc">
+<title id="title">Core Everyday Emoji Set — visual preview</title>
+<desc id="desc">A simple preview of 67 common emoji glyphs grouped by category. Glyphs use the viewer’s system emoji font; original PNG artwork is planned separately.</desc>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="64" y="68" font-family="Arial,sans-serif" font-size="14" font-weight="700" letter-spacing="2.2" fill="#71798b">PRISM PEBBLE · EMOJI LIBRARY</text>
+<text x="64" y="126" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#17213a">Core everyday assortment</text>
+<text x="64" y="164" font-family="Arial,sans-serif" font-size="18" fill="#586174">67 familiar emoji concepts · 9 useful categories</text>
+<rect x="64" y="190" width="1072" height="1" fill="#e7eaf0"/>
+<text x="68" y="254" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">SMILEYS</text>
+<text x="350" y="266" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="grinning face">😀</text>
+<text x="426" y="266" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="face with tears of joy">😂</text>
+<text x="502" y="266" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="rolling on the floor laughing">🤣</text>
+<text x="578" y="266" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="thinking face">🤔</text>
+<text x="654" y="266" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="smiling face with heart-eyes">😍</text>
+<text x="730" y="266" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="winking face">😉</text>
+<text x="806" y="266" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="smiling face with sunglasses">😎</text>
+<text x="882" y="266" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="red heart">❤️</text>
+<line x1="64" y1="302" x2="1136" y2="302" stroke="#edf0f5"/>
+<text x="68" y="336" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">PEOPLE</text>
+<text x="350" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="waving hand">👋</text>
+<text x="426" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="thumbs up">👍</text>
+<text x="502" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="clapping hands">👏</text>
+<text x="578" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="folded hands">🙏</text>
+<text x="654" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="raising hands">🙌</text>
+<text x="730" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="woman">👩</text>
+<text x="806" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="man">👨</text>
+<text x="882" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="person walking">🚶</text>
+<text x="958" y="348" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="technologist">🧑‍💻</text>
+<line x1="64" y1="384" x2="1136" y2="384" stroke="#edf0f5"/>
+<text x="68" y="418" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">ANIMALS &amp; NATURE</text>
+<text x="350" y="430" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="dog face">🐶</text>
+<text x="426" y="430" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="cat face">🐱</text>
+<text x="502" y="430" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="deciduous tree">🌳</text>
+<text x="578" y="430" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="cherry blossom">🌸</text>
+<text x="654" y="430" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="butterfly">🦋</text>
+<text x="730" y="430" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="honeybee">🐝</text>
+<line x1="64" y1="466" x2="1136" y2="466" stroke="#edf0f5"/>
+<text x="68" y="500" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">TRAVEL &amp; PLACES</text>
+<text x="350" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="sun">☀️</text>
+<text x="426" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="automobile">🚗</text>
+<text x="502" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="airplane">✈️</text>
+<text x="578" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="rocket">🚀</text>
+<text x="654" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="house">🏠</text>
+<text x="730" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="globe showing Americas">🌎</text>
+<text x="806" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="beach with umbrella">🏖️</text>
+<text x="882" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="train">🚆</text>
+<text x="958" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="bicycle">🚲</text>
+<text x="1034" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="alarm clock">⏰</text>
+<text x="1110" y="512" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="fire">🔥</text>
+<line x1="64" y1="548" x2="1136" y2="548" stroke="#edf0f5"/>
+<text x="68" y="582" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">FOOD &amp; DRINK</text>
+<text x="350" y="594" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="pizza">🍕</text>
+<text x="426" y="594" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="hamburger">🍔</text>
+<text x="502" y="594" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="french fries">🍟</text>
+<text x="578" y="594" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="birthday cake">🎂</text>
+<text x="654" y="594" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="hot beverage">☕</text>
+<text x="730" y="594" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="banana">🍌</text>
+<text x="806" y="594" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="red apple">🍎</text>
+<text x="882" y="594" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="strawberry">🍓</text>
+<line x1="64" y1="630" x2="1136" y2="630" stroke="#edf0f5"/>
+<text x="68" y="664" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">ACTIVITIES</text>
+<text x="350" y="676" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="soccer ball">⚽</text>
+<text x="426" y="676" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="basketball">🏀</text>
+<text x="502" y="676" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="trophy">🏆</text>
+<text x="578" y="676" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="party popper">🎉</text>
+<text x="654" y="676" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="wrapped gift">🎁</text>
+<line x1="64" y1="712" x2="1136" y2="712" stroke="#edf0f5"/>
+<text x="68" y="746" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">OBJECTS</text>
+<text x="350" y="758" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="musical note">🎵</text>
+<text x="426" y="758" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="guitar">🎸</text>
+<text x="502" y="758" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="mobile phone">📱</text>
+<text x="578" y="758" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="laptop">💻</text>
+<text x="654" y="758" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="camera">📷</text>
+<text x="730" y="758" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="light bulb">💡</text>
+<text x="806" y="758" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="open book">📖</text>
+<text x="882" y="758" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="key">🔑</text>
+<line x1="64" y1="794" x2="1136" y2="794" stroke="#edf0f5"/>
+<text x="68" y="828" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">SYMBOLS</text>
+<text x="350" y="840" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="check mark">✔️</text>
+<text x="426" y="840" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="warning">⚠️</text>
+<text x="502" y="840" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="plus">➕</text>
+<text x="578" y="840" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="recycling symbol">♻️</text>
+<line x1="64" y1="876" x2="1136" y2="876" stroke="#edf0f5"/>
+<text x="68" y="910" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1" fill="#747d91">FLAGS</text>
+<text x="350" y="922" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="flag: United States">🇺🇸</text>
+<text x="426" y="922" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="flag: United Kingdom">🇬🇧</text>
+<text x="502" y="922" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="flag: Uzbekistan">🇺🇿</text>
+<text x="578" y="922" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="flag: Japan">🇯🇵</text>
+<text x="654" y="922" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="flag: Germany">🇩🇪</text>
+<text x="730" y="922" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="flag: France">🇫🇷</text>
+<text x="806" y="922" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="flag: India">🇮🇳</text>
+<text x="882" y="922" text-anchor="middle" font-family="Apple Color Emoji, Segoe UI Emoji, Noto Color Emoji, sans-serif" font-size="46" aria-label="flag: Brazil">🇧🇷</text>
+<line x1="64" y1="958" x2="1136" y2="958" stroke="#edf0f5"/>
+<text x="64" y="1046" font-family="Arial,sans-serif" font-size="13" fill="#7b8498">Visual sample only: these are platform emoji glyphs, not the library’s original PNG artwork. The starter PNG assets are being designed.</text>
 </svg>
 
