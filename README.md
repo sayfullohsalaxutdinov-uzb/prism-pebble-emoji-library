@@ -22,6 +22,8 @@ The core set is an editorial selection of everyday concepts, not a claim about m
 
 For users who need broader Unicode coverage, `emoji-inventory.csv` and `manifest.json` contain the complete 3,963-entry Unicode 18.0 fully-qualified reference inventory. The core set is the approachable starting point; the full reference catalogue is optional.
 
+The full manifest includes country and territory flags. Some operating systems or code viewers may display a flag sequence as its two regional-indicator letters instead of a flag image; the `emoji` field and `codepoints` still contain the complete Unicode sequence.
+
 The core set uses the official Unicode names and code points, but it is not an item-for-item transcription of the linked Figma pack. Its public pages do not provide a named item manifest. The repo layout follows the presentation pattern of [icons8/3d-kit](https://github.com/icons8/3d-kit); no Icons8 artwork is included or copied.
 
 ## Visual direction for the original assets
