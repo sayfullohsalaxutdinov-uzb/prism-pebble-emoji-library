@@ -4,7 +4,7 @@
 
 A small, visual starter assortment of **67 familiar emoji concepts** across 9 categories. The preview shows the actual emoji characters included in the core set, so visitors can quickly picture the range before using the library.
 
-> The preview renders Unicode glyphs with the viewer’s system emoji font. Original transparent PNG artwork in the Prism Pebble visual style is planned separately and is not included yet.
+> Country flags in the preview are drawn as vector illustrations so they display consistently. Other emoji use the viewer’s system emoji font. Original transparent PNG artwork in the Prism Pebble visual style is planned separately and is not included yet.
 
 ## Browse the starter assortment
 
@@ -63,4 +63,3 @@ python scripts/build_preview.py
 ## Licensing
 
 The pinned Unicode source is © Unicode, Inc. and distributed under the [Unicode License v3](https://www.unicode.org/license.txt). The inventory contains standard names and code points, not Unicode vendor artwork. No license has yet been assigned to the original artwork planned for this project; confirm its ownership and choose an artwork license before public release. This project is independent of and unaffiliated with Icons8.
-
