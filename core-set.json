@@ -1,0 +1,1138 @@
+{
+  "schemaVersion": 1,
+  "title": "Core Everyday Emoji Set",
+  "selectionNote": "A curated starter assortment of familiar everyday emoji concepts. This is an editorial starter selection, not a usage-frequency ranking.",
+  "sourceManifest": "manifest.json",
+  "count": 67,
+  "categories": [
+    {
+      "name": "Smileys",
+      "count": 8
+    },
+    {
+      "name": "People",
+      "count": 9
+    },
+    {
+      "name": "Animals & Nature",
+      "count": 6
+    },
+    {
+      "name": "Travel & Places",
+      "count": 11
+    },
+    {
+      "name": "Food & Drink",
+      "count": 8
+    },
+    {
+      "name": "Activities",
+      "count": 5
+    },
+    {
+      "name": "Objects",
+      "count": 8
+    },
+    {
+      "name": "Symbols",
+      "count": 4
+    },
+    {
+      "name": "Flags",
+      "count": 8
+    }
+  ],
+  "artworkStatus": "planned",
+  "assets": [
+    {
+      "id": "u18-1f600",
+      "emoji": "😀",
+      "name": "grinning face",
+      "category": "Smileys",
+      "unicodeGroup": "Smileys & Emotion",
+      "subgroup": "face-smiling",
+      "unicodeVersion": "E1.0",
+      "codepoints": [
+        "1F600"
+      ],
+      "filename": "grinning-face--1f600.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f602",
+      "emoji": "😂",
+      "name": "face with tears of joy",
+      "category": "Smileys",
+      "unicodeGroup": "Smileys & Emotion",
+      "subgroup": "face-smiling",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F602"
+      ],
+      "filename": "face-with-tears-of-joy--1f602.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f923",
+      "emoji": "🤣",
+      "name": "rolling on the floor laughing",
+      "category": "Smileys",
+      "unicodeGroup": "Smileys & Emotion",
+      "subgroup": "face-smiling",
+      "unicodeVersion": "E3.0",
+      "codepoints": [
+        "1F923"
+      ],
+      "filename": "rolling-on-the-floor-laughing--1f923.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f914",
+      "emoji": "🤔",
+      "name": "thinking face",
+      "category": "Smileys",
+      "unicodeGroup": "Smileys & Emotion",
+      "subgroup": "face-hand",
+      "unicodeVersion": "E1.0",
+      "codepoints": [
+        "1F914"
+      ],
+      "filename": "thinking-face--1f914.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f60d",
+      "emoji": "😍",
+      "name": "smiling face with heart-eyes",
+      "category": "Smileys",
+      "unicodeGroup": "Smileys & Emotion",
+      "subgroup": "face-affection",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F60D"
+      ],
+      "filename": "smiling-face-with-heart-eyes--1f60d.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f609",
+      "emoji": "😉",
+      "name": "winking face",
+      "category": "Smileys",
+      "unicodeGroup": "Smileys & Emotion",
+      "subgroup": "face-smiling",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F609"
+      ],
+      "filename": "winking-face--1f609.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f60e",
+      "emoji": "😎",
+      "name": "smiling face with sunglasses",
+      "category": "Smileys",
+      "unicodeGroup": "Smileys & Emotion",
+      "subgroup": "face-glasses",
+      "unicodeVersion": "E1.0",
+      "codepoints": [
+        "1F60E"
+      ],
+      "filename": "smiling-face-with-sunglasses--1f60e.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f44b",
+      "emoji": "👋",
+      "name": "waving hand",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "hand-fingers-open",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F44B"
+      ],
+      "filename": "waving-hand--1f44b.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f44d",
+      "emoji": "👍",
+      "name": "thumbs up",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "hand-fingers-closed",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F44D"
+      ],
+      "filename": "thumbs-up--1f44d.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f44f",
+      "emoji": "👏",
+      "name": "clapping hands",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "hands",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F44F"
+      ],
+      "filename": "clapping-hands--1f44f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f64f",
+      "emoji": "🙏",
+      "name": "folded hands",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "hands",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F64F"
+      ],
+      "filename": "folded-hands--1f64f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f64c",
+      "emoji": "🙌",
+      "name": "raising hands",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "hands",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F64C"
+      ],
+      "filename": "raising-hands--1f64c.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f469",
+      "emoji": "👩",
+      "name": "woman",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "person",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F469"
+      ],
+      "filename": "woman--1f469.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f468",
+      "emoji": "👨",
+      "name": "man",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "person",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F468"
+      ],
+      "filename": "man--1f468.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f6b6",
+      "emoji": "🚶",
+      "name": "person walking",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "person-activity",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F6B6"
+      ],
+      "filename": "person-walking--1f6b6.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f9d1-200d-1f4bb",
+      "emoji": "🧑‍💻",
+      "name": "technologist",
+      "category": "People",
+      "unicodeGroup": "People & Body",
+      "subgroup": "person-role",
+      "unicodeVersion": "E12.1",
+      "codepoints": [
+        "1F9D1",
+        "200D",
+        "1F4BB"
+      ],
+      "filename": "technologist--1f9d1-200d-1f4bb.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f436",
+      "emoji": "🐶",
+      "name": "dog face",
+      "category": "Animals & Nature",
+      "unicodeGroup": "Animals & Nature",
+      "subgroup": "animal-mammal",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F436"
+      ],
+      "filename": "dog-face--1f436.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f431",
+      "emoji": "🐱",
+      "name": "cat face",
+      "category": "Animals & Nature",
+      "unicodeGroup": "Animals & Nature",
+      "subgroup": "animal-mammal",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F431"
+      ],
+      "filename": "cat-face--1f431.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-2600-fe0f",
+      "emoji": "☀️",
+      "name": "sun",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "sky & weather",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "2600",
+        "FE0F"
+      ],
+      "filename": "sun--2600-fe0f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f333",
+      "emoji": "🌳",
+      "name": "deciduous tree",
+      "category": "Animals & Nature",
+      "unicodeGroup": "Animals & Nature",
+      "subgroup": "plant-other",
+      "unicodeVersion": "E1.0",
+      "codepoints": [
+        "1F333"
+      ],
+      "filename": "deciduous-tree--1f333.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f338",
+      "emoji": "🌸",
+      "name": "cherry blossom",
+      "category": "Animals & Nature",
+      "unicodeGroup": "Animals & Nature",
+      "subgroup": "plant-flower",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F338"
+      ],
+      "filename": "cherry-blossom--1f338.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f98b",
+      "emoji": "🦋",
+      "name": "butterfly",
+      "category": "Animals & Nature",
+      "unicodeGroup": "Animals & Nature",
+      "subgroup": "animal-bug",
+      "unicodeVersion": "E3.0",
+      "codepoints": [
+        "1F98B"
+      ],
+      "filename": "butterfly--1f98b.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f41d",
+      "emoji": "🐝",
+      "name": "honeybee",
+      "category": "Animals & Nature",
+      "unicodeGroup": "Animals & Nature",
+      "subgroup": "animal-bug",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F41D"
+      ],
+      "filename": "honeybee--1f41d.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-2764-fe0f",
+      "emoji": "❤️",
+      "name": "red heart",
+      "category": "Smileys",
+      "unicodeGroup": "Smileys & Emotion",
+      "subgroup": "heart",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "2764",
+        "FE0F"
+      ],
+      "filename": "red-heart--2764-fe0f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f355",
+      "emoji": "🍕",
+      "name": "pizza",
+      "category": "Food & Drink",
+      "unicodeGroup": "Food & Drink",
+      "subgroup": "food-prepared",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F355"
+      ],
+      "filename": "pizza--1f355.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f354",
+      "emoji": "🍔",
+      "name": "hamburger",
+      "category": "Food & Drink",
+      "unicodeGroup": "Food & Drink",
+      "subgroup": "food-prepared",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F354"
+      ],
+      "filename": "hamburger--1f354.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f35f",
+      "emoji": "🍟",
+      "name": "french fries",
+      "category": "Food & Drink",
+      "unicodeGroup": "Food & Drink",
+      "subgroup": "food-prepared",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F35F"
+      ],
+      "filename": "french-fries--1f35f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f382",
+      "emoji": "🎂",
+      "name": "birthday cake",
+      "category": "Food & Drink",
+      "unicodeGroup": "Food & Drink",
+      "subgroup": "food-sweet",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F382"
+      ],
+      "filename": "birthday-cake--1f382.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-2615",
+      "emoji": "☕",
+      "name": "hot beverage",
+      "category": "Food & Drink",
+      "unicodeGroup": "Food & Drink",
+      "subgroup": "drink",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "2615"
+      ],
+      "filename": "hot-beverage--2615.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f34c",
+      "emoji": "🍌",
+      "name": "banana",
+      "category": "Food & Drink",
+      "unicodeGroup": "Food & Drink",
+      "subgroup": "food-fruit",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F34C"
+      ],
+      "filename": "banana--1f34c.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f34e",
+      "emoji": "🍎",
+      "name": "red apple",
+      "category": "Food & Drink",
+      "unicodeGroup": "Food & Drink",
+      "subgroup": "food-fruit",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F34E"
+      ],
+      "filename": "red-apple--1f34e.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f353",
+      "emoji": "🍓",
+      "name": "strawberry",
+      "category": "Food & Drink",
+      "unicodeGroup": "Food & Drink",
+      "subgroup": "food-fruit",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F353"
+      ],
+      "filename": "strawberry--1f353.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f697",
+      "emoji": "🚗",
+      "name": "automobile",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "transport-ground",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F697"
+      ],
+      "filename": "automobile--1f697.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-2708-fe0f",
+      "emoji": "✈️",
+      "name": "airplane",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "transport-air",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "2708",
+        "FE0F"
+      ],
+      "filename": "airplane--2708-fe0f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f680",
+      "emoji": "🚀",
+      "name": "rocket",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "transport-air",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F680"
+      ],
+      "filename": "rocket--1f680.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f3e0",
+      "emoji": "🏠",
+      "name": "house",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "place-building",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F3E0"
+      ],
+      "filename": "house--1f3e0.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f30e",
+      "emoji": "🌎",
+      "name": "globe showing Americas",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "place-map",
+      "unicodeVersion": "E0.7",
+      "codepoints": [
+        "1F30E"
+      ],
+      "filename": "globe-showing-americas--1f30e.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f3d6-fe0f",
+      "emoji": "🏖️",
+      "name": "beach with umbrella",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "place-geographic",
+      "unicodeVersion": "E0.7",
+      "codepoints": [
+        "1F3D6",
+        "FE0F"
+      ],
+      "filename": "beach-with-umbrella--1f3d6-fe0f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f686",
+      "emoji": "🚆",
+      "name": "train",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "transport-ground",
+      "unicodeVersion": "E1.0",
+      "codepoints": [
+        "1F686"
+      ],
+      "filename": "train--1f686.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f6b2",
+      "emoji": "🚲",
+      "name": "bicycle",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "transport-ground",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F6B2"
+      ],
+      "filename": "bicycle--1f6b2.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-26bd",
+      "emoji": "⚽",
+      "name": "soccer ball",
+      "category": "Activities",
+      "unicodeGroup": "Activities",
+      "subgroup": "sport",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "26BD"
+      ],
+      "filename": "soccer-ball--26bd.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f3c0",
+      "emoji": "🏀",
+      "name": "basketball",
+      "category": "Activities",
+      "unicodeGroup": "Activities",
+      "subgroup": "sport",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F3C0"
+      ],
+      "filename": "basketball--1f3c0.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f3c6",
+      "emoji": "🏆",
+      "name": "trophy",
+      "category": "Activities",
+      "unicodeGroup": "Activities",
+      "subgroup": "award-medal",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F3C6"
+      ],
+      "filename": "trophy--1f3c6.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f3b5",
+      "emoji": "🎵",
+      "name": "musical note",
+      "category": "Objects",
+      "unicodeGroup": "Objects",
+      "subgroup": "music",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F3B5"
+      ],
+      "filename": "musical-note--1f3b5.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f3b8",
+      "emoji": "🎸",
+      "name": "guitar",
+      "category": "Objects",
+      "unicodeGroup": "Objects",
+      "subgroup": "musical-instrument",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F3B8"
+      ],
+      "filename": "guitar--1f3b8.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f389",
+      "emoji": "🎉",
+      "name": "party popper",
+      "category": "Activities",
+      "unicodeGroup": "Activities",
+      "subgroup": "event",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F389"
+      ],
+      "filename": "party-popper--1f389.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f4f1",
+      "emoji": "📱",
+      "name": "mobile phone",
+      "category": "Objects",
+      "unicodeGroup": "Objects",
+      "subgroup": "phone",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F4F1"
+      ],
+      "filename": "mobile-phone--1f4f1.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f4bb",
+      "emoji": "💻",
+      "name": "laptop",
+      "category": "Objects",
+      "unicodeGroup": "Objects",
+      "subgroup": "computer",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F4BB"
+      ],
+      "filename": "laptop--1f4bb.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f4f7",
+      "emoji": "📷",
+      "name": "camera",
+      "category": "Objects",
+      "unicodeGroup": "Objects",
+      "subgroup": "light & video",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F4F7"
+      ],
+      "filename": "camera--1f4f7.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f4a1",
+      "emoji": "💡",
+      "name": "light bulb",
+      "category": "Objects",
+      "unicodeGroup": "Objects",
+      "subgroup": "light & video",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F4A1"
+      ],
+      "filename": "light-bulb--1f4a1.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f4d6",
+      "emoji": "📖",
+      "name": "open book",
+      "category": "Objects",
+      "unicodeGroup": "Objects",
+      "subgroup": "book-paper",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F4D6"
+      ],
+      "filename": "open-book--1f4d6.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f511",
+      "emoji": "🔑",
+      "name": "key",
+      "category": "Objects",
+      "unicodeGroup": "Objects",
+      "subgroup": "lock",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F511"
+      ],
+      "filename": "key--1f511.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f381",
+      "emoji": "🎁",
+      "name": "wrapped gift",
+      "category": "Activities",
+      "unicodeGroup": "Activities",
+      "subgroup": "event",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F381"
+      ],
+      "filename": "wrapped-gift--1f381.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-23f0",
+      "emoji": "⏰",
+      "name": "alarm clock",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "time",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "23F0"
+      ],
+      "filename": "alarm-clock--23f0.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f525",
+      "emoji": "🔥",
+      "name": "fire",
+      "category": "Travel & Places",
+      "unicodeGroup": "Travel & Places",
+      "subgroup": "sky & weather",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F525"
+      ],
+      "filename": "fire--1f525.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-2714-fe0f",
+      "emoji": "✔️",
+      "name": "check mark",
+      "category": "Symbols",
+      "unicodeGroup": "Symbols",
+      "subgroup": "other-symbol",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "2714",
+        "FE0F"
+      ],
+      "filename": "check-mark--2714-fe0f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-26a0-fe0f",
+      "emoji": "⚠️",
+      "name": "warning",
+      "category": "Symbols",
+      "unicodeGroup": "Symbols",
+      "subgroup": "warning",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "26A0",
+        "FE0F"
+      ],
+      "filename": "warning--26a0-fe0f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-2795",
+      "emoji": "➕",
+      "name": "plus",
+      "category": "Symbols",
+      "unicodeGroup": "Symbols",
+      "subgroup": "math",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "2795"
+      ],
+      "filename": "plus--2795.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-267b-fe0f",
+      "emoji": "♻️",
+      "name": "recycling symbol",
+      "category": "Symbols",
+      "unicodeGroup": "Symbols",
+      "subgroup": "other-symbol",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "267B",
+        "FE0F"
+      ],
+      "filename": "recycling-symbol--267b-fe0f.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f1fa-1f1f8",
+      "emoji": "🇺🇸",
+      "name": "flag: United States",
+      "category": "Flags",
+      "unicodeGroup": "Flags",
+      "subgroup": "country-flag",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F1FA",
+        "1F1F8"
+      ],
+      "filename": "flag-united-states--1f1fa-1f1f8.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f1ec-1f1e7",
+      "emoji": "🇬🇧",
+      "name": "flag: United Kingdom",
+      "category": "Flags",
+      "unicodeGroup": "Flags",
+      "subgroup": "country-flag",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F1EC",
+        "1F1E7"
+      ],
+      "filename": "flag-united-kingdom--1f1ec-1f1e7.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f1fa-1f1ff",
+      "emoji": "🇺🇿",
+      "name": "flag: Uzbekistan",
+      "category": "Flags",
+      "unicodeGroup": "Flags",
+      "subgroup": "country-flag",
+      "unicodeVersion": "E2.0",
+      "codepoints": [
+        "1F1FA",
+        "1F1FF"
+      ],
+      "filename": "flag-uzbekistan--1f1fa-1f1ff.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f1ef-1f1f5",
+      "emoji": "🇯🇵",
+      "name": "flag: Japan",
+      "category": "Flags",
+      "unicodeGroup": "Flags",
+      "subgroup": "country-flag",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F1EF",
+        "1F1F5"
+      ],
+      "filename": "flag-japan--1f1ef-1f1f5.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f1e9-1f1ea",
+      "emoji": "🇩🇪",
+      "name": "flag: Germany",
+      "category": "Flags",
+      "unicodeGroup": "Flags",
+      "subgroup": "country-flag",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F1E9",
+        "1F1EA"
+      ],
+      "filename": "flag-germany--1f1e9-1f1ea.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f1eb-1f1f7",
+      "emoji": "🇫🇷",
+      "name": "flag: France",
+      "category": "Flags",
+      "unicodeGroup": "Flags",
+      "subgroup": "country-flag",
+      "unicodeVersion": "E0.6",
+      "codepoints": [
+        "1F1EB",
+        "1F1F7"
+      ],
+      "filename": "flag-france--1f1eb-1f1f7.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f1ee-1f1f3",
+      "emoji": "🇮🇳",
+      "name": "flag: India",
+      "category": "Flags",
+      "unicodeGroup": "Flags",
+      "subgroup": "country-flag",
+      "unicodeVersion": "E2.0",
+      "codepoints": [
+        "1F1EE",
+        "1F1F3"
+      ],
+      "filename": "flag-india--1f1ee-1f1f3.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    },
+    {
+      "id": "u18-1f1e7-1f1f7",
+      "emoji": "🇧🇷",
+      "name": "flag: Brazil",
+      "category": "Flags",
+      "unicodeGroup": "Flags",
+      "subgroup": "country-flag",
+      "unicodeVersion": "E2.0",
+      "codepoints": [
+        "1F1E7",
+        "1F1F7"
+      ],
+      "filename": "flag-brazil--1f1e7-1f1f7.png",
+      "status": "planned",
+      "assetAvailable": false,
+      "revision": 0
+    }
+  ]
+}
+
