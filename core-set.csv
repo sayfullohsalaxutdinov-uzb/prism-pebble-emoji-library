@@ -1,0 +1,69 @@
+id,emoji,name,category,unicodeGroup,subgroup,unicodeVersion,codepoints,filename,status,assetAvailable,revision
+u18-1f600,😀,grinning face,Smileys,Smileys & Emotion,face-smiling,E1.0,1F600,grinning-face--1f600.png,planned,False,0
+u18-1f602,😂,face with tears of joy,Smileys,Smileys & Emotion,face-smiling,E0.6,1F602,face-with-tears-of-joy--1f602.png,planned,False,0
+u18-1f923,🤣,rolling on the floor laughing,Smileys,Smileys & Emotion,face-smiling,E3.0,1F923,rolling-on-the-floor-laughing--1f923.png,planned,False,0
+u18-1f914,🤔,thinking face,Smileys,Smileys & Emotion,face-hand,E1.0,1F914,thinking-face--1f914.png,planned,False,0
+u18-1f60d,😍,smiling face with heart-eyes,Smileys,Smileys & Emotion,face-affection,E0.6,1F60D,smiling-face-with-heart-eyes--1f60d.png,planned,False,0
+u18-1f609,😉,winking face,Smileys,Smileys & Emotion,face-smiling,E0.6,1F609,winking-face--1f609.png,planned,False,0
+u18-1f60e,😎,smiling face with sunglasses,Smileys,Smileys & Emotion,face-glasses,E1.0,1F60E,smiling-face-with-sunglasses--1f60e.png,planned,False,0
+u18-1f44b,👋,waving hand,People,People & Body,hand-fingers-open,E0.6,1F44B,waving-hand--1f44b.png,planned,False,0
+u18-1f44d,👍,thumbs up,People,People & Body,hand-fingers-closed,E0.6,1F44D,thumbs-up--1f44d.png,planned,False,0
+u18-1f44f,👏,clapping hands,People,People & Body,hands,E0.6,1F44F,clapping-hands--1f44f.png,planned,False,0
+u18-1f64f,🙏,folded hands,People,People & Body,hands,E0.6,1F64F,folded-hands--1f64f.png,planned,False,0
+u18-1f64c,🙌,raising hands,People,People & Body,hands,E0.6,1F64C,raising-hands--1f64c.png,planned,False,0
+u18-1f469,👩,woman,People,People & Body,person,E0.6,1F469,woman--1f469.png,planned,False,0
+u18-1f468,👨,man,People,People & Body,person,E0.6,1F468,man--1f468.png,planned,False,0
+u18-1f6b6,🚶,person walking,People,People & Body,person-activity,E0.6,1F6B6,person-walking--1f6b6.png,planned,False,0
+u18-1f9d1-200d-1f4bb,🧑‍💻,technologist,People,People & Body,person-role,E12.1,1F9D1 200D 1F4BB,technologist--1f9d1-200d-1f4bb.png,planned,False,0
+u18-1f436,🐶,dog face,Animals & Nature,Animals & Nature,animal-mammal,E0.6,1F436,dog-face--1f436.png,planned,False,0
+u18-1f431,🐱,cat face,Animals & Nature,Animals & Nature,animal-mammal,E0.6,1F431,cat-face--1f431.png,planned,False,0
+u18-2600-fe0f,☀️,sun,Travel & Places,Travel & Places,sky & weather,E0.6,2600 FE0F,sun--2600-fe0f.png,planned,False,0
+u18-1f333,🌳,deciduous tree,Animals & Nature,Animals & Nature,plant-other,E1.0,1F333,deciduous-tree--1f333.png,planned,False,0
+u18-1f338,🌸,cherry blossom,Animals & Nature,Animals & Nature,plant-flower,E0.6,1F338,cherry-blossom--1f338.png,planned,False,0
+u18-1f98b,🦋,butterfly,Animals & Nature,Animals & Nature,animal-bug,E3.0,1F98B,butterfly--1f98b.png,planned,False,0
+u18-1f41d,🐝,honeybee,Animals & Nature,Animals & Nature,animal-bug,E0.6,1F41D,honeybee--1f41d.png,planned,False,0
+u18-2764-fe0f,❤️,red heart,Smileys,Smileys & Emotion,heart,E0.6,2764 FE0F,red-heart--2764-fe0f.png,planned,False,0
+u18-1f355,🍕,pizza,Food & Drink,Food & Drink,food-prepared,E0.6,1F355,pizza--1f355.png,planned,False,0
+u18-1f354,🍔,hamburger,Food & Drink,Food & Drink,food-prepared,E0.6,1F354,hamburger--1f354.png,planned,False,0
+u18-1f35f,🍟,french fries,Food & Drink,Food & Drink,food-prepared,E0.6,1F35F,french-fries--1f35f.png,planned,False,0
+u18-1f382,🎂,birthday cake,Food & Drink,Food & Drink,food-sweet,E0.6,1F382,birthday-cake--1f382.png,planned,False,0
+u18-2615,☕,hot beverage,Food & Drink,Food & Drink,drink,E0.6,2615,hot-beverage--2615.png,planned,False,0
+u18-1f34c,🍌,banana,Food & Drink,Food & Drink,food-fruit,E0.6,1F34C,banana--1f34c.png,planned,False,0
+u18-1f34e,🍎,red apple,Food & Drink,Food & Drink,food-fruit,E0.6,1F34E,red-apple--1f34e.png,planned,False,0
+u18-1f353,🍓,strawberry,Food & Drink,Food & Drink,food-fruit,E0.6,1F353,strawberry--1f353.png,planned,False,0
+u18-1f697,🚗,automobile,Travel & Places,Travel & Places,transport-ground,E0.6,1F697,automobile--1f697.png,planned,False,0
+u18-2708-fe0f,✈️,airplane,Travel & Places,Travel & Places,transport-air,E0.6,2708 FE0F,airplane--2708-fe0f.png,planned,False,0
+u18-1f680,🚀,rocket,Travel & Places,Travel & Places,transport-air,E0.6,1F680,rocket--1f680.png,planned,False,0
+u18-1f3e0,🏠,house,Travel & Places,Travel & Places,place-building,E0.6,1F3E0,house--1f3e0.png,planned,False,0
+u18-1f30e,🌎,globe showing Americas,Travel & Places,Travel & Places,place-map,E0.7,1F30E,globe-showing-americas--1f30e.png,planned,False,0
+u18-1f3d6-fe0f,🏖️,beach with umbrella,Travel & Places,Travel & Places,place-geographic,E0.7,1F3D6 FE0F,beach-with-umbrella--1f3d6-fe0f.png,planned,False,0
+u18-1f686,🚆,train,Travel & Places,Travel & Places,transport-ground,E1.0,1F686,train--1f686.png,planned,False,0
+u18-1f6b2,🚲,bicycle,Travel & Places,Travel & Places,transport-ground,E0.6,1F6B2,bicycle--1f6b2.png,planned,False,0
+u18-26bd,⚽,soccer ball,Activities,Activities,sport,E0.6,26BD,soccer-ball--26bd.png,planned,False,0
+u18-1f3c0,🏀,basketball,Activities,Activities,sport,E0.6,1F3C0,basketball--1f3c0.png,planned,False,0
+u18-1f3c6,🏆,trophy,Activities,Activities,award-medal,E0.6,1F3C6,trophy--1f3c6.png,planned,False,0
+u18-1f3b5,🎵,musical note,Objects,Objects,music,E0.6,1F3B5,musical-note--1f3b5.png,planned,False,0
+u18-1f3b8,🎸,guitar,Objects,Objects,musical-instrument,E0.6,1F3B8,guitar--1f3b8.png,planned,False,0
+u18-1f389,🎉,party popper,Activities,Activities,event,E0.6,1F389,party-popper--1f389.png,planned,False,0
+u18-1f4f1,📱,mobile phone,Objects,Objects,phone,E0.6,1F4F1,mobile-phone--1f4f1.png,planned,False,0
+u18-1f4bb,💻,laptop,Objects,Objects,computer,E0.6,1F4BB,laptop--1f4bb.png,planned,False,0
+u18-1f4f7,📷,camera,Objects,Objects,light & video,E0.6,1F4F7,camera--1f4f7.png,planned,False,0
+u18-1f4a1,💡,light bulb,Objects,Objects,light & video,E0.6,1F4A1,light-bulb--1f4a1.png,planned,False,0
+u18-1f4d6,📖,open book,Objects,Objects,book-paper,E0.6,1F4D6,open-book--1f4d6.png,planned,False,0
+u18-1f511,🔑,key,Objects,Objects,lock,E0.6,1F511,key--1f511.png,planned,False,0
+u18-1f381,🎁,wrapped gift,Activities,Activities,event,E0.6,1F381,wrapped-gift--1f381.png,planned,False,0
+u18-23f0,⏰,alarm clock,Travel & Places,Travel & Places,time,E0.6,23F0,alarm-clock--23f0.png,planned,False,0
+u18-1f525,🔥,fire,Travel & Places,Travel & Places,sky & weather,E0.6,1F525,fire--1f525.png,planned,False,0
+u18-2714-fe0f,✔️,check mark,Symbols,Symbols,other-symbol,E0.6,2714 FE0F,check-mark--2714-fe0f.png,planned,False,0
+u18-26a0-fe0f,⚠️,warning,Symbols,Symbols,warning,E0.6,26A0 FE0F,warning--26a0-fe0f.png,planned,False,0
+u18-2795,➕,plus,Symbols,Symbols,math,E0.6,2795,plus--2795.png,planned,False,0
+u18-267b-fe0f,♻️,recycling symbol,Symbols,Symbols,other-symbol,E0.6,267B FE0F,recycling-symbol--267b-fe0f.png,planned,False,0
+u18-1f1fa-1f1f8,🇺🇸,flag: United States,Flags,Flags,country-flag,E0.6,1F1FA 1F1F8,flag-united-states--1f1fa-1f1f8.png,planned,False,0
+u18-1f1ec-1f1e7,🇬🇧,flag: United Kingdom,Flags,Flags,country-flag,E0.6,1F1EC 1F1E7,flag-united-kingdom--1f1ec-1f1e7.png,planned,False,0
+u18-1f1fa-1f1ff,🇺🇿,flag: Uzbekistan,Flags,Flags,country-flag,E2.0,1F1FA 1F1FF,flag-uzbekistan--1f1fa-1f1ff.png,planned,False,0
+u18-1f1ef-1f1f5,🇯🇵,flag: Japan,Flags,Flags,country-flag,E0.6,1F1EF 1F1F5,flag-japan--1f1ef-1f1f5.png,planned,False,0
+u18-1f1e9-1f1ea,🇩🇪,flag: Germany,Flags,Flags,country-flag,E0.6,1F1E9 1F1EA,flag-germany--1f1e9-1f1ea.png,planned,False,0
+u18-1f1eb-1f1f7,🇫🇷,flag: France,Flags,Flags,country-flag,E0.6,1F1EB 1F1F7,flag-france--1f1eb-1f1f7.png,planned,False,0
+u18-1f1ee-1f1f3,🇮🇳,flag: India,Flags,Flags,country-flag,E2.0,1F1EE 1F1F3,flag-india--1f1ee-1f1f3.png,planned,False,0
+u18-1f1e7-1f1f7,🇧🇷,flag: Brazil,Flags,Flags,country-flag,E2.0,1F1E7 1F1F7,flag-brazil--1f1e7-1f1f7.png,planned,False,0
+
