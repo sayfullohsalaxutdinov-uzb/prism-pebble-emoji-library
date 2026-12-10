@@ -1,8 +1,9 @@
 {
-  "name": "independent-emoji-asset-library",
+  "name": "prism-pebble-emoji-library",
   "version": "0.1.0",
   "private": true,
-  "description": "Original emoji asset library with a Unicode 18.0 inventory baseline",
+  "description": "A curated everyday emoji starter set with a complete Unicode reference inventory",
   "license": "UNLICENSED",
-  "files": ["png", "manifest.json", "emoji-inventory.csv", "README.md", "preview.svg", "data/emoji-test-18.0.txt"]
+  "files": ["png", "core-set.json", "core-set.csv", "manifest.json", "emoji-inventory.csv", "README.md", "preview.svg", "data/emoji-test-18.0.txt"]
 }
+
